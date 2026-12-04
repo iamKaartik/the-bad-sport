@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Bad Sport | Game Night Club</title>
+  <meta name="description" content="The Bad Sport is a weekly game-night club. Request a seat. We check who you are, then write to you ourselves.">
+  <meta name="theme-color" content="#070708">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/style.css?v=18">
+</head>
+<body>
+  <svg class="noise" aria-hidden="true">
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" stitchTiles="stitch"/>
+    </filter>
+    <rect width="100%" height="100%" filter="url(#grain)"/>
+  </svg>
+  <div class="glow" aria-hidden="true"></div>
+  <header class="nav">
+    <a class="logo" href="#top">the <span>bad</span> sport</a>
+    <nav>
+      <a href="#games">games</a>
+      <a href="#clock">nights</a>
+      <a href="#join" class="btn btn-sm">join</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="pill"><span class="dot" aria-hidden="true"></span> every week · lobby open</p>
+        <h1>Touch cardboard.<br><em>become the plot.</em></h1>
+        <p class="tagline">A club for people who take game night seriously. Snacks welcome. Egos stay outside.</p>
+        <div class="cta">
+          <a href="#join" class="btn">Make your player card</a>
+          <button class="btn btn-ghost roll-trigger" type="button">Deal me in</button>
+        </div>
+      </div>
+
+      <aside class="stage">
+        <p class="stage-kicker">the bad hand</p>
+        <span class="sticker sticker-a">no takebacks</span>
+        <div class="hand-wrap">
+        <div class="stage-orbit" aria-hidden="true"><span>♠</span><span>♥</span><span>♦</span><span>♣</span></div>
+        <button type="button" id="die" class="hand" aria-label="Deal a hand">
+          <span class="hand-back">
+            <b>BS</b>
+            <small>the bad sport</small>
+          </span>
+          <span class="hand-face">
+            <span class="hand-rank" id="handRank">A</span>
+            <span class="hand-title" id="fateQ">The Host</span>
+          </span>
+        </button>
+        </div>
+        <p id="dieMsg" class="die-msg">One card. It tells you who you are tonight.</p>
+      </aside>
+    </section>
+
+    <section id="games" class="section games">
+      <div class="section-head">
+        <p class="kicker">the shelf</p>
+        <h2>A few names.<br><em>Not the closet.</em></h2>
+        <p class="sub">People shout these first. They are a sample, not the menu. Party, strategy, cozy, campaign, classic, weird — if it fits on a table, it can show up.</p>
+      </div>
+      <div class="shelf" aria-label="Sample of games people ask for. The library is larger.">
+        <span>Catan</span><span>Wingspan</span><span>Codenames</span><span>Azul</span>
+        <span>Ticket to Ride</span><span>Cascadia</span><span>Root</span><span>Splendor</span>
+        <span>Dixit</span><span>Wavelength</span><span>Everdell</span><span>The Crew</span>
+        <span>Gloomhaven</span><span>Pandemic</span><span>Spirit Island</span><span>Heat</span>
+        <span>Exploding Kittens</span><span>Just One</span><span>Coup</span><span>Chess</span>
+        <span>Uno</span><span>Patchwork</span><span>Sky Team</span><span>Betrayal</span>
+        <span class="more">and a lot that isn’t listed here</span>
+      </div>
+      <div class="moods">
+        <article class="mood mood-lime">
+          <span>party</span>
+          <h3>Loud tables</h3>
+          <p>Bluffing, shouting, one-word clues. The box changes every week.</p>
+          <i>best after 9</i>
+        </article>
+        <article class="mood mood-blush">
+          <span>strategy</span>
+          <h3>Long games</h3>
+          <p>Engines, routes, and betrayal that still gets a rematch.</p>
+          <i>rematch likely</i>
+        </article>
+        <article class="mood mood-cream">
+          <span>cozy</span>
+          <h3>Soft shelves</h3>
+          <p>Pretty boards, low stakes, the kind of night you stay for.</p>
+          <i>stay late</i>
+        </article>
+        <article class="mood mood-ink">
+          <span>campaign</span>
+          <h3>The big boxes</h3>
+          <p>Stories that take a month. We clear the table and commit.</p>
+          <i>clear a month</i>
+        </article>
+      </div>
+      <p class="bring">Don’t see yours? Good. Bring it. Someone here already wants to learn it.</p>
+    </section>
+
+    <section class="section clock" id="clock">
+      <div class="section-head">
+        <p class="kicker">the clock</p>
+        <h2>Seven to eleven.<br><em>Then the room stays.</em></h2>
+        <p class="sub">Every weekly night runs like this. Games from 7 to 11. After that, stay for the people.</p>
+      </div>
+      <ol class="clock-list">
+        <li>
+          <time>7 pm</time>
+          <div>
+            <h3>First box</h3>
+            <p>Games start. Names get said once, then a box hits the table.</p>
+          </div>
+        </li>
+        <li>
+          <time>7–11</time>
+          <div>
+            <h3>The table</h3>
+            <p>Phones down. Someone can teach the game they brought. Then you play it.</p>
+          </div>
+        </li>
+        <li>
+          <time>11 pm</time>
+          <div>
+            <h3>Last score</h3>
+            <p>Games end. The winner can say what happened. The points stop counting.</p>
+          </div>
+        </li>
+        <li>
+          <time>11 on</time>
+          <div>
+            <h3>The room</h3>
+            <p>Stay if you want. Walk around, talk, make a friend. No board required.</p>
+          </div>
+        </li>
+      </ol>
+      <div class="pack">
+        <p>Bring one of these</p>
+        <ul>
+          <li>A game you can teach in ten minutes</li>
+          <li>Something to share, even if it is only a story</li>
+          <li>The nerve to lose in public</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="join" class="section join">
+      <div class="join-copy">
+        <p class="kicker">membership</p>
+        <h2>Take a <em>seat.</em></h2>
+        <p class="sub">Tell us who you are. Company and LinkedIn keep the room real. Instagram only if you want it known.</p>
+        <aside class="seat-preview" aria-hidden="true">
+          <p>REQUEST</p>
+          <strong>Your name</strong>
+          <span>Company · city</span>
+          <em>The Bad Sport</em>
+        </aside>
+        <ul class="secrets">
+          <li><b>It lands in the sheet.</b> Every request is a row we can read.</li>
+          <li><b>We check it ourselves.</b> Company and LinkedIn are how we know you.</li>
+          <li><b>Then we write to you.</b> A seat is real only after that email.</li>
+        </ul>
+      </div>
+
+      <form id="regForm" class="form" novalidate>
+        <p class="form-kicker">Season 01 · your card</p>
+        <div class="row">
+          <label>Gamertag
+            <input name="gamertag" placeholder="ada_table" required autocomplete="nickname" maxlength="20">
+            <small class="err" data-for="gamertag"></small>
+          </label>
+          <label>Full name
+            <input name="full_name" placeholder="Your name" required autocomplete="name" maxlength="80">
+            <small class="err" data-for="full_name"></small>
+          </label>
+        </div>
+        <div class="row">
+          <label>Email
+            <input name="email" type="email" placeholder="you@example.com" required autocomplete="email" maxlength="120">
+            <small class="err" data-for="email"></small>
+          </label>
+          <label>City <span class="opt">optional</span>
+            <input name="city" placeholder="Where do you roll?" autocomplete="address-level2" maxlength="60">
+            <small class="err" data-for="city"></small>
+          </label>
+        </div>
+        <label>Company
+          <input name="company" placeholder="Where you work" required autocomplete="organization" maxlength="80">
+          <small class="err" data-for="company"></small>
+        </label>
+        <div class="row">
+          <label>LinkedIn
+            <input name="linkedin" placeholder="linkedin.com/in/you" required maxlength="200" autocomplete="url">
+            <small class="err" data-for="linkedin"></small>
+          </label>
+          <label>Instagram <span class="opt">optional</span>
+            <input name="instagram" placeholder="@you" maxlength="120" autocomplete="off">
+            <small class="err" data-for="instagram"></small>
+          </label>
+        </div>
+
+        <fieldset>
+          <legend>Your player type</legend>
+          <div class="chips radio">
+            <label><input type="radio" name="player_type" value="strategist"><span>Strategist</span></label>
+            <label><input type="radio" name="player_type" value="chaos-goblin"><span>Chaos goblin</span></label>
+            <label><input type="radio" name="player_type" value="cozy-gamer"><span>Cozy gamer</span></label>
+            <label><input type="radio" name="player_type" value="party-starter"><span>Party starter</span></label>
+            <label><input type="radio" name="player_type" value="rules-lawyer"><span>Rules lawyer</span></label>
+          </div>
+          <small class="err" data-for="player_type"></small>
+        </fieldset>
+
+        <fieldset>
+          <legend>Experience</legend>
+          <div class="chips radio">
+            <label><input type="radio" name="experience" value="newbie"><span>Newbie</span></label>
+            <label><input type="radio" name="experience" value="casual"><span>Casual</span></label>
+            <label><input type="radio" name="experience" value="veteran"><span>Veteran</span></label>
+            <label><input type="radio" name="experience" value="final-boss"><span>Final boss</span></label>
+          </div>
+          <small class="err" data-for="experience"></small>
+        </fieldset>
+
+        <fieldset>
+          <legend>Games you already love <span class="opt">the names on this page, not the whole closet</span></legend>
+          <div class="chips check" id="gameChips"></div>
+          <p class="hint">Missing yours? That’s normal. The closet is bigger than this list.</p>
+        </fieldset>
+
+        <label class="toggle">
+          <input type="checkbox" name="game_night">
+          <span>Email me about upcoming nights</span>
+        </label>
+
+        <p class="fine">Company, LinkedIn, and email stay with the organizers. We use them to verify you. They are not shown on this page.</p>
+        <button class="btn btn-block" id="submitBtn" type="submit">Request a seat</button>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section id="success" class="section success" hidden>
+      <div class="player-card" id="playerCard">
+        <p class="pc-top">REQUEST <b id="pcNum">#0</b></p>
+        <div class="pc-avatar">♟️</div>
+        <h3 id="pcTag">gamertag</h3>
+        <p id="pcType" class="pc-sub"></p>
+        <p class="pc-foot">THE BAD SPORT · SEASON 01 · PENDING</p>
+      </div>
+      <h2>Request received. <em>We’ll write to you.</em></h2>
+      <p class="sub">We check the sheet ourselves. If there’s a seat, the email comes from us.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>the bad sport · members only · no ghosts · © <span id="yr"></span></p>
+  </footer>
+
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <script src="static/config.js?v=1"></script>
+  <script src="static/app.js?v=11"></script>
+</body>
+</html>
