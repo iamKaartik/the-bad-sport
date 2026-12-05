@@ -1,4 +1,4 @@
-# The Bad Sport
+# Out of Office Club
 
 A game-night club page. The site is plain HTML, CSS, and JavaScript, so it can sit on a free static host. Seat requests are appended to a private Google Sheet.
 

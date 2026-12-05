@@ -1,5 +1,5 @@
 /**
- * The Bad Sport — writes seat requests into the club spreadsheet.
+ * Out of Office Club — writes seat requests into the club spreadsheet.
  *
  * Spreadsheet (keep this private):
  * https://docs.google.com/spreadsheets/d/10XLmdwMBrrBqunFQ4IxjsCanKNhu_JRZbFTU63nOnNg/edit
