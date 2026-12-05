@@ -1,15 +1,15 @@
 :root {
-  --bg: #070708;
-  --ink: #f5f5f5;
-  --mute: #a1a1aa;
-  --line: rgba(255, 255, 255, 0.12);
-  --lime: #ff4d1c;
-  --ink-on-lime: #140800;
-  --cream: #f5f5f5;
-  --blush: #ff4d1c;
-  --violet: #a1a1aa;
-  --ivory: #ffffff;
-  --card: #111113;
+  --bg: #204d39;
+  --ink: #f2eddc;
+  --mute: #d5dece;
+  --line: rgba(242, 237, 220, 0.18);
+  --lime: #ff8530;
+  --ink-on-lime: #173528;
+  --cream: #f2eddc;
+  --blush: #ff8530;
+  --violet: #d5dece;
+  --ivory: #f2eddc;
+  --card: #183f2e;
   --radius: 24px;
   --sans: "Outfit", "Avenir Next", system-ui, sans-serif;
   --serif: "Syne", "Avenir Next", system-ui, sans-serif;
@@ -24,7 +24,7 @@ body {
   font-size: 1.05rem;
   color: var(--ink);
   background:
-    radial-gradient(720px 420px at 88% -8%, rgba(255, 77, 28, 0.22), transparent 58%),
+    radial-gradient(720px 420px at 88% -8%, rgba(255, 133, 48, 0.18), transparent 58%),
     var(--bg);
   line-height: 1.45;
   min-height: 100vh;
@@ -60,7 +60,7 @@ em {
   top: -120px;
   right: 4%;
   border-radius: 50%;
-  background: rgba(255, 77, 28, 0.28);
+  background: rgba(143, 196, 158, 0.28);
   filter: blur(18px);
   pointer-events: none;
   animation: drift 11s ease-in-out infinite alternate;
@@ -77,7 +77,7 @@ em {
 .glow::before {
   width: 380px;
   height: 380px;
-  background: rgba(255, 77, 28, 0.12);
+  background: rgba(143, 196, 158, 0.16);
   left: -58vw;
   top: 38vh;
   animation: drift 14s ease-in-out infinite alternate-reverse;
@@ -109,7 +109,7 @@ em {
   width: 100%;
   max-width: 100vw;
   padding: 16px max(16px, env(safe-area-inset-right)) 16px max(16px, env(safe-area-inset-left));
-  background: rgba(7, 7, 8, 0.78);
+  background: rgba(32, 77, 57, 0.88);
   backdrop-filter: blur(18px);
   border-bottom: 1px solid var(--line);
 }
@@ -162,8 +162,8 @@ em {
   cursor: pointer;
   padding: 14px 22px;
   border-radius: 999px;
-  background: #fff;
-  color: #111113;
+  background: #f2eddc;
+  color: #173528;
   font: inherit;
   font-weight: 600;
   font-size: 0.95rem;
@@ -172,7 +172,7 @@ em {
   transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease;
 }
 
-.btn:hover { transform: translateY(-2px); background: #f2f2f2; }
+.btn:hover { transform: translateY(-2px); background: #fff8ee; }
 .btn:active { transform: translateY(0) scale(0.98); }
 .btn:focus-visible { outline: 3px solid var(--cream); outline-offset: 3px; }
 .btn-sm { padding: 9px 16px; font-size: 0.88rem; }
@@ -305,10 +305,10 @@ h1 em { font-size: 1em; }
 .stage {
   position: relative;
   background:
-    radial-gradient(420px 240px at 50% 42%, rgba(255, 77, 28, 0.2), transparent 68%),
+    radial-gradient(420px 240px at 50% 42%, rgba(255, 133, 48, 0.2), transparent 68%),
     linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
     linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
-    #101012;
+    #183f2e;
   background-size: auto, 28px 28px, 28px 28px, auto;
   border: 1px solid var(--line);
   border-radius: 28px;
@@ -348,7 +348,7 @@ h1 em { font-size: 1em; }
   top: 50%;
   margin: -134px 0 0 -134px;
   border-radius: 50%;
-  border: 1px dashed rgba(255, 77, 28, 0.45);
+  border: 1px dashed rgba(255, 133, 48, 0.45);
   animation: spin 16s linear infinite;
   pointer-events: none;
 }
@@ -378,7 +378,7 @@ h1 em { font-size: 1em; }
   top: 18px;
   right: 20px;
   background: var(--blush);
-  color: #2a0b14;
+  color: #173528;
   transform: rotate(8deg);
   animation: wobble 4.5s ease-in-out infinite;
 }
@@ -424,8 +424,8 @@ h1 em { font-size: 1em; }
 .hand-back {
   overflow: hidden;
   background:
-    radial-gradient(circle at 50% 42%, rgba(255, 77, 28, 0.28), transparent 46%),
-    repeating-linear-gradient(135deg, #1c1c20 0 12px, #101012 12px 24px);
+    radial-gradient(circle at 50% 42%, rgba(255, 133, 48, 0.28), transparent 46%),
+    repeating-linear-gradient(135deg, #1e4a38 0 12px, #163628 12px 24px);
   border: 1px solid var(--lime);
   color: var(--lime);
   gap: 8px;
@@ -464,8 +464,8 @@ h1 em { font-size: 1em; }
 .hand-face {
   display: none;
   background: var(--ivory);
-  color: #1a140f;
-  border: 1px solid #e6dcc8;
+  color: #173528;
+  border: 1px solid #e4dcc8;
   align-items: flex-start;
   justify-content: space-between;
   padding: 16px 16px 18px;
@@ -738,7 +738,7 @@ h1 em { font-size: 1em; }
 
 .card:hover {
   transform: translateY(-6px);
-  border-color: rgba(255, 77, 28, 0.45);
+  border-color: rgba(255, 133, 48, 0.45);
 }
 
 .card .emoji { font-size: 2rem; display: block; margin-bottom: 18px; }
@@ -788,7 +788,7 @@ h1 em { font-size: 1em; }
 
 .house-list li:hover {
   transform: translateX(8px);
-  border-color: rgba(255, 77, 28, 0.45);
+  border-color: rgba(255, 133, 48, 0.45);
 }
 
 .house-list b {
@@ -875,7 +875,7 @@ h1 em { font-size: 1em; }
   padding: 36px 32px 32px;
   border-radius: 28px;
   border: 1px solid var(--line);
-  background: #101012;
+  background: #183f2e;
 }
 
 .seat-preview {
@@ -955,9 +955,9 @@ h1 em { font-size: 1em; }
   padding: 22px 22px 8px;
   border-radius: 24px;
   background:
-    linear-gradient(90deg, rgba(255, 77, 28, 0.14), transparent 42%),
+    linear-gradient(90deg, rgba(255, 133, 48, 0.14), transparent 42%),
     var(--card);
-  border: 1px solid rgba(255, 77, 28, 0.28);
+  border: 1px solid rgba(255, 133, 48, 0.28);
 }
 
 .pack p {
@@ -1042,7 +1042,7 @@ h1 em { font-size: 1em; }
 }
 
 .form {
-  background: #0c0c0e;
+  background: #163828;
   border: 1px solid var(--line);
   border-radius: 24px;
   padding: 26px;
@@ -1088,19 +1088,19 @@ input:not([type]) {
   padding: 13px 14px;
   border-radius: 14px;
   border: 1px solid var(--line);
-  background: #0c0b09;
+  background: #122e24;
   color: var(--ink);
   font: inherit;
   font-size: 16px;
   font-weight: 500;
 }
 
-input::placeholder { color: #8a8174; }
+input::placeholder { color: #9aab96; }
 
 input:focus {
   outline: none;
   border-color: var(--lime);
-  box-shadow: 0 0 0 4px rgba(255, 77, 28, 0.16);
+  box-shadow: 0 0 0 4px rgba(255, 133, 48, 0.2);
 }
 
 input.bad { border-color: var(--blush); }
@@ -1132,7 +1132,7 @@ legend {
   padding: 8px 13px;
   border-radius: 999px;
   border: 1px solid var(--line);
-  background: #0c0b09;
+  background: #122e24;
   cursor: pointer;
   font-weight: 600;
   font-size: 0.86rem;
@@ -1159,7 +1159,7 @@ legend {
   font-size: 0.95rem;
 }
 
-.toggle input { width: 18px; height: 18px; accent-color: #ff4d1c; }
+.toggle input { width: 18px; height: 18px; accent-color: #ff8530; }
 
 .hint {
   margin: -4px 0 12px;

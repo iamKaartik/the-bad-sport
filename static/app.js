@@ -87,7 +87,7 @@
   function resize() { canvas.width = innerWidth; canvas.height = innerHeight; }
   addEventListener('resize', resize); resize();
   function burst() {
-    const colors = ['#ff4d1c', '#ffffff', '#f5f5f5', '#ffb199', '#a1a1aa'];
+    const colors = ['#ff8530', '#f2eddc', '#ffffff', '#204d39', '#d5dece'];
     for (let i = 0; i < 160; i++) {
       parts.push({
         x: innerWidth / 2, y: innerHeight / 2.5,
