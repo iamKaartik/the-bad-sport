@@ -121,6 +121,20 @@ em {
   font-size: clamp(1.05rem, 3.2vw, 1.35rem);
 }
 
+.logo b {
+  display: inline-grid;
+  place-items: center;
+  margin-right: 8px;
+  padding: 3px 6px 2px;
+  border-radius: 7px;
+  background: var(--lime);
+  color: var(--ink-on-lime);
+  font-size: 0.68em;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  vertical-align: 2px;
+}
+
 .logo span {
   font-family: var(--serif);
   font-style: normal;
@@ -238,6 +252,26 @@ h1 em { font-size: 1em; }
   letter-spacing: -0.02em;
 }
 
+.areas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: -6px 0 22px;
+  padding: 0;
+  list-style: none;
+}
+
+.areas li {
+  padding: 6px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--cream);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
 .cta { display: flex; gap: 12px; flex-wrap: wrap; }
 
 .stats {
@@ -272,7 +306,10 @@ h1 em { font-size: 1em; }
   position: relative;
   background:
     radial-gradient(420px 240px at 50% 42%, rgba(255, 77, 28, 0.2), transparent 68%),
+    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
     #101012;
+  background-size: auto, 28px 28px, 28px 28px, auto;
   border: 1px solid var(--line);
   border-radius: 28px;
   overflow: visible;
